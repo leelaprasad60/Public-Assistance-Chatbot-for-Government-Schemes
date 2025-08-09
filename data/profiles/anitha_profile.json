@@ -1,0 +1,25 @@
+{
+  "name": "Anitha",
+  "age": 26,
+  "gender": "Female",
+  "marital_status": "Married",
+  "education": "Graduate",
+  "occupation": "Housewife",
+  "employment_status": "Unemployed",
+  "state": "Bihar",
+  "area_type": "Urban",
+  "category": [
+    "General"
+  ],
+  "family_size": 4,
+  "annual_income": 200000,
+  "family_income": 350000,
+  "land_ownership": false,
+  "agricultural_land": null,
+  "disability": false,
+  "bank_account": false,
+  "aadhar_linked": null,
+  "mobile_linked": null,
+  "pension_scheme": false,
+  "insurance_scheme": false
+}

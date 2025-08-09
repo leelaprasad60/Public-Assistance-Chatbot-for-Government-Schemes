@@ -1,0 +1,26 @@
+{
+  "name": "B Leela",
+  "age": 20,
+  "gender": "Male",
+  "marital_status": "Single",
+  "education": "12th Pass",
+  "occupation": "student",
+  "employment_status": "Student",
+  "state": "Telangana",
+  "area_type": "Urban",
+  "category": [
+    "General",
+    "EWS"
+  ],
+  "family_size": 2,
+  "annual_income": 1,
+  "family_income": 240000,
+  "land_ownership": false,
+  "agricultural_land": null,
+  "disability": false,
+  "bank_account": true,
+  "aadhar_linked": true,
+  "mobile_linked": true,
+  "pension_scheme": false,
+  "insurance_scheme": false
+}

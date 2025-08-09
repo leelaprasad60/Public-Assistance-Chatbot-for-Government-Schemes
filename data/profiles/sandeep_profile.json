@@ -1,0 +1,25 @@
+{
+  "name": "Sandeep",
+  "age": 23,
+  "gender": "Male",
+  "marital_status": "Single",
+  "education": "Graduate",
+  "occupation": "None",
+  "employment_status": "Unemployed",
+  "state": "Telangana",
+  "area_type": "Urban",
+  "category": [
+    "General"
+  ],
+  "family_size": 4,
+  "annual_income": null,
+  "family_income": 250000,
+  "land_ownership": false,
+  "agricultural_land": null,
+  "disability": true,
+  "bank_account": false,
+  "aadhar_linked": null,
+  "mobile_linked": null,
+  "pension_scheme": false,
+  "insurance_scheme": false
+}

@@ -1,0 +1,13 @@
+{
+  "name": "Leela",
+  "age": 20,
+  "gender": "Other",
+  "income": 100000,
+  "occupation": "Doctor",
+  "state": "telangana",
+  "area_type": "Urban",
+  "category": [
+    "General"
+  ],
+  "family_size": 5
+}

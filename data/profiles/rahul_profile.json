@@ -1,0 +1,25 @@
+{
+  "name": "Rahul",
+  "age": 30,
+  "gender": "Male",
+  "marital_status": "Married",
+  "education": "Post Graduate",
+  "occupation": "Farmer",
+  "employment_status": "Self-Employed",
+  "state": "Andhra Pradesh",
+  "area_type": "Rural",
+  "category": [
+    "ST"
+  ],
+  "family_size": 6,
+  "annual_income": 300000,
+  "family_income": 400000,
+  "land_ownership": true,
+  "agricultural_land": 5.0,
+  "disability": false,
+  "bank_account": true,
+  "aadhar_linked": true,
+  "mobile_linked": true,
+  "pension_scheme": false,
+  "insurance_scheme": false
+}

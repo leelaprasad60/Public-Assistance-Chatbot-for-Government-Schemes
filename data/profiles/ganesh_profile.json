@@ -1,0 +1,25 @@
+{
+  "name": "Ganesh",
+  "age": 19,
+  "gender": "Male",
+  "marital_status": "Single",
+  "education": "Graduate",
+  "occupation": "Student",
+  "employment_status": "Student",
+  "state": "Karnataka",
+  "area_type": "Urban",
+  "category": [
+    "Minority"
+  ],
+  "family_size": 4,
+  "annual_income": 400000,
+  "family_income": 400000,
+  "land_ownership": false,
+  "agricultural_land": null,
+  "disability": false,
+  "bank_account": false,
+  "aadhar_linked": true,
+  "mobile_linked": true,
+  "pension_scheme": false,
+  "insurance_scheme": false
+}

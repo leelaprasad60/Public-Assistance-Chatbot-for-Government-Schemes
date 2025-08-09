@@ -1,0 +1,13 @@
+{
+  "name": "Aryan ",
+  "age": 20,
+  "gender": "Male",
+  "income": 500000,
+  "occupation": "student",
+  "state": "Bihar",
+  "area_type": "Urban",
+  "category": [
+    "SC"
+  ],
+  "family_size": 6
+}

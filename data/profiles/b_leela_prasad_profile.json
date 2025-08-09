@@ -1,0 +1,25 @@
+{
+  "name": "B Leela Prasad",
+  "age": 20,
+  "gender": "Male",
+  "marital_status": "Unmarried",
+  "education": "12th Pass",
+  "occupation": "student",
+  "employment_status": "Student",
+  "state": "telangana",
+  "area_type": "Urban",
+  "category": [
+    "General"
+  ],
+  "family_size": 4,
+  "annual_income": null,
+  "family_income": 240000,
+  "land_ownership": false,
+  "agricultural_land": null,
+  "disability": false,
+  "bank_account": true,
+  "aadhar_linked": true,
+  "mobile_linked": true,
+  "pension_scheme": false,
+  "insurance_scheme": false
+}
